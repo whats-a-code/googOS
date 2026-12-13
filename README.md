@@ -6,8 +6,8 @@ bobOS is a stinky, closed source, command-line OS that still uses legacy BIOS (e
 dont look at this
 
 # Features (stinky old bobOS)
-Command line only
-Custom filesystem
-ONE actual program
-Commands other than bute are just a big switch/case block
+Command line only\
+Custom filesystem\
+ONE actual program\
+Commands other than bute are just a big switch/case block\
 No backspace or arrow key functionality except for bute
