@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="googOS/googOS.vcxproj" />
+  <Project Path="googOS/googOS.vcxproj" Id="73583706-0019-4a2d-a55b-d47dfb0c97ad" />
 </Solution>
