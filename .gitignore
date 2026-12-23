@@ -218,8 +218,9 @@ rcf/
 old
 # no
 
-# Build files i use. If you want, you can get the scripts i use in the scripts branch (no way)
+# Build files i use
 build.sh
+*.efi
 *.o
 *.so
 
