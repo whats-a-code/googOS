@@ -216,6 +216,12 @@ rcf/
 
 # Remind me to delete this folder
 old
+# no
+
+# Build files i use. If you want, you can get the scripts i use in the scripts branch (no way)
+build.sh
+*.o
+*.so
 
 # Windows Store app package directories and files
 AppPackages/
