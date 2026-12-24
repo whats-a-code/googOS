@@ -222,7 +222,8 @@ old
 build.sh
 *.efi
 *.o
-*.so
+*.so 
+# ^ silicone oxide
 
 # Windows Store app package directories and files
 AppPackages/
